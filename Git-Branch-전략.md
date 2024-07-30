@@ -6,9 +6,11 @@
    - 이 브랜치는 테스트 실패를 허용하는가?
    - 이 브랜치는 임시로 운영하는가? 유지하지 않고 수시로 삭제하는가?
 
+- 메인 브랜치에 머지하는 주기: 
+
 https://docs.github.com/en/get-started/using-github/github-flow
 
 <br>
 
 ### 2. 개발 전용 브랜치
-- 
+- fork한 리포지토리에서 개발 브랜치로 pull request를 날린다.
