@@ -86,7 +86,6 @@ https://docs.github.com/en/get-started/using-github/github-flow
         - 단, merge 전까지는 코드가 덮어씌워지지는 않는다.
     - `git merge origin/develop`
         - local에 반영된다.
-    
 4. 만약 충돌이 발생하면 충돌을 해결한다
     - 층돌이 발생한 파일을 수정한다.
     - 이후 git add, commit하면 이전에 pull 했던게 자동으로 들어온다.
