@@ -112,6 +112,14 @@ https://docs.github.com/en/get-started/using-github/github-flow
 4. merge
 
 
+- - -
 
+### pull 받고 새로운 기능 구현 시작할 때
 
-
+1. 현재 브랜치인 `feature-member-entity`가 최신 상태라고 가정하자
+2. `develop` 브랜치로 checkout한다.
+3. `develop` 브랜치에 `feature-member-entity`를 merge한다.
+    - `git merge feature-member-entity`
+4. 두 브랜치가 같아진다.
+5. 새로운 브랜치로 갈아탄다.
+    - `git checkout -b feature-member-service`
