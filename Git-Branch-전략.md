@@ -81,6 +81,7 @@ https://docs.github.com/en/get-started/using-github/github-flow
         - `git pull --rebase origin develop`
 
 4. fetch + merge   
+    - https://www.atlassian.com/git/tutorials/merging-vs-rebasing
     - 개발 중인 `feature-member-entity` 브랜치에서 수행
     - `git fetch origin develop`
         - 개인 리포지토리에 있는 최신 변경본이 local에 가져와진다.
