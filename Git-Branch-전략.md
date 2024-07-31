@@ -75,7 +75,8 @@ https://docs.github.com/en/get-started/using-github/github-flow
     - local의 develop에서 현재 작업 중인 브랜치로 pull해온다.
     - 예) `git pull develop`
 4. 충돌을 해결하고, 실행이 되는지까지 확인하고나서, push한다. 이때는, 원격의 develop으로 push한다.
-    - 예) `git push origin develop`
+    - 예) `git push origin feature-member-entity`
+    - 🌟 뒤에 내 브랜치명을 적어야 한다.
 5. github에서 pull request 날린다. 이때 defaul가 main으로 되어 있는데, ⭐ 반드시 develop 브랜치로 변경한다!
 6. ⭐ 다른 팀원이 merge한다.
 
