@@ -70,15 +70,21 @@ https://docs.github.com/en/get-started/using-github/github-flow
 
 1. local에서 작업한 내용을 git add, git commit 한다.
 2. sync fork
-    - 해당 작업을 통해 local의 develop 브랜치가 최신 상태로 변경된다.
+    - 해당 작업을 통해 개인 리포지토리의 모든 브랜치(develop 포함)가 최신 상태로 변경된다.
+    - 다만, local에 있는 develop 브랜치까지 자동으로 최신 상태로 변경되지는 않는다.
 3. pull
-    - `git pull origin develop` -> 이게 오류가 남 (왜❓) 
-    - local의 develop에서 현재 작업 중인 브랜치로 pull해온다.
-    - `git pull --rebase origin develop`
-4. 충돌을 해결하고, 실행이 되는지까지 확인하고나서, push한다. 이때는, 원격의 develop으로 push한다.
+    - 개발 중인 `feature-member-entity` 브랜치에서 수행
+    - `git pull origin develop`
+        - 개인 리포지토리의 `develop` 브랜치에서 로컬의 현재 작업 중인 브랜치(`feature-member-entity`)로 pull해온다.
+    - 만약 안되면... `git pull --rebase origin develop`
+4. 만약 충돌이 발생하면 충돌을 해결한다
+    - 층돌이 발생한 파일을 수정한다.
+    - 이후 git add, commit하면 이전에 pull 했던게 자동으로 들어온다.
+5. 실행이 되는지까지 확인하고나서, push한다. 이때는, 개인 리포지토리의 원하는 브랜치로 push한다.
     - 예) `git push origin feature-member-entity`
     - 🌟 뒤에 내 브랜치명을 적어야 한다.
-5. github에서 pull request 날린다. 이때 default가 main으로 되어 있는데, ⭐ 반드시 develop 브랜치로 변경한다!
+    - ❌ `develop` 쓰는게 아님
+5. 개인 리포지토리에서 원본 리포지토리의 `develop` 브랜치로 pull request 날린다. 이때 default가 `main`으로 되어 있는데, ⭐ 반드시 `develop` 브랜치로 변경한다!
 6. ⭐ 다른 팀원이 merge한다.
 
 - - -
