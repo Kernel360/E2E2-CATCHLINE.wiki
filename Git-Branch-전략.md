@@ -14,3 +14,21 @@ https://docs.github.com/en/get-started/using-github/github-flow
 
 ### 2. 개발 전용 브랜치
 - fork한 리포지토리에서 개발 브랜치로 pull request를 날린다.
+
+
+
+### 브랜치 이름 전략
+
+- 하이푼(-)을 사용한다.
+- 예시) `feature-user-member`
+
+### 브랜치, pull request 단위
+
+- Entity, Repository 추가시 pr
+- Service, Dto 추가시 pr
+- Controller 추가시 pr
+
+
+
+
+
