@@ -87,15 +87,19 @@ https://docs.github.com/en/get-started/using-github/github-flow
         - 단, merge 전까지는 코드가 덮어씌워지지는 않는다.
     - `git merge origin/develop`
         - local에 반영된다.
+
 4. 만약 충돌이 발생하면 충돌을 해결한다
     - 층돌이 발생한 파일을 수정한다.
     - 이후 git add, commit하면 이전에 pull 했던게 자동으로 들어온다.
+
 5. 실행이 되는지까지 확인하고나서, push한다. 이때는, 개인 리포지토리의 원하는 브랜치로 push한다.
     - 예) `git push origin feature-member-entity`
     - 🌟 뒤에 내 브랜치명을 적어야 한다.
     - ❌ `develop` 쓰는게 아님
-5. 개인 리포지토리에서 원본 리포지토리의 `develop` 브랜치로 pull request 날린다. 이때 default가 `main`으로 되어 있는데, ⭐ 반드시 `develop` 브랜치로 변경한다!
-6. ⭐ 다른 팀원이 merge한다.
+
+6. 개인 리포지토리에서 원본 리포지토리의 `develop` 브랜치로 pull request 날린다. 이때 default가 `main`으로 되어 있는데, ⭐ 반드시 `develop` 브랜치로 변경한다!
+
+7. ⭐ 다른 팀원이 merge한다.
 
 - - -
 
