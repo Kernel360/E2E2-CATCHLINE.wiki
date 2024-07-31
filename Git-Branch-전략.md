@@ -53,7 +53,7 @@ https://docs.github.com/en/get-started/using-github/github-flow
 1. 원본 Repository의 develop 브랜치를 개발에 사용한다.
 2. 팀원들이 각각 이를 Fork
     - main 브랜치만 Fork 체크박스 해제
-3. Fork한 개인 리포지토리를 clone하여 사용. 
+3. Fork한 개인 리포지토리에서 `git clone` 
 4. `git status`로 현재 브랜치 확인해보기
     - 처음에는 아마 `main` 브랜치일 것이다.
 5. main 브랜치에는 개발 중인 코드가 없으니, develop 브랜치로 체크아웃한다.
@@ -64,9 +64,11 @@ https://docs.github.com/en/get-started/using-github/github-flow
 7. Intellij에서 열 때 build.gradle 파일을 open
 
 
+- - -
+
 ### pull request 하는 방법
 
-1. 작업 내용을 git add, git commit 한다.
+1. local에서 작업한 내용을 git add, git commit 한다.
 2. sync fork
     - 해당 작업을 통해 local의 develop 브랜치가 최신 상태로 변경된다.
 3. pull
@@ -75,9 +77,11 @@ https://docs.github.com/en/get-started/using-github/github-flow
 4. 충돌을 해결하고, 실행이 되는지까지 확인하고나서, push한다. 이때는, 원격의 develop으로 push한다.
     - 예) `git push origin develop`
 5. github에서 pull request 날린다. 이때 defaul가 main으로 되어 있는데, ⭐ 반드시 develop 브랜치로 변경한다!
-   
+6. ⭐ 다른 팀원이 merge한다.
 
-### pull request 취소하는 방법
+- - -
+
+### pull request 취소하는 방법(merge 이전)
 
 1. close pull request → branch 삭제
     - 이렇게 하면 local repository에 있는 내가 작업 중이던 branch가 삭제 된다.
