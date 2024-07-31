@@ -72,8 +72,7 @@ https://docs.github.com/en/get-started/using-github/github-flow
 2. sync fork
     - 해당 작업을 통해 개인 리포지토리의 모든 브랜치(develop 포함)가 최신 상태로 변경된다.
     - 다만, local에 있는 develop 브랜치까지 자동으로 최신 상태로 변경되지는 않는다.
-
-3-1. pull
+3. pull
     - 개발 중인 `feature-member-entity` 브랜치에서 수행
     - `git pull origin develop`
         - 개인 리포지토리의 `develop` 브랜치에서 로컬의 현재 작업 중인 브랜치(`feature-member-entity`)로 pull해온다.
@@ -81,7 +80,7 @@ https://docs.github.com/en/get-started/using-github/github-flow
         - merge 방법을 정해줘야 함. 
         - `git pull --rebase origin develop`
 
-3-2. fetch + merge   
+4. fetch + merge   
     - 개발 중인 `feature-member-entity` 브랜치에서 수행
     - `git fetch origin develop`
         - 개인 리포지토리에 있는 최신 변경본이 local에 가져와진다.
@@ -89,18 +88,18 @@ https://docs.github.com/en/get-started/using-github/github-flow
     - `git merge origin/develop`
         - local에 반영된다.
 
-4. 만약 충돌이 발생하면 충돌을 해결한다
+5. 만약 충돌이 발생하면 충돌을 해결한다
     - 층돌이 발생한 파일을 수정한다.
     - 이후 git add, commit하면 이전에 pull 했던게 자동으로 들어온다.
 
-5. 실행이 되는지까지 확인하고나서, push한다. 이때는, 개인 리포지토리의 원하는 브랜치로 push한다.
+6. 실행이 되는지까지 확인하고나서, push한다. 이때는, 개인 리포지토리의 원하는 브랜치로 push한다.
     - 예) `git push origin feature-member-entity`
     - 🌟 뒤에 내 브랜치명을 적어야 한다.
     - ❌ `develop` 쓰는게 아님
 
-6. 개인 리포지토리에서 원본 리포지토리의 `develop` 브랜치로 pull request 날린다. 이때 default가 `main`으로 되어 있는데, ⭐ 반드시 `develop` 브랜치로 변경한다!
+7. 개인 리포지토리에서 원본 리포지토리의 `develop` 브랜치로 pull request 날린다. 이때 default가 `main`으로 되어 있는데, ⭐ 반드시 `develop` 브랜치로 변경한다!
 
-7. ⭐ 다른 팀원이 merge한다.
+8. ⭐ 다른 팀원이 merge한다.
 
 - - -
 
