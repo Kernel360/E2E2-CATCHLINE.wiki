@@ -72,6 +72,7 @@ https://docs.github.com/en/get-started/using-github/github-flow
 2. sync fork
     - 해당 작업을 통해 개인 리포지토리의 모든 브랜치(develop 포함)가 최신 상태로 변경된다.
     - 다만, local에 있는 develop 브랜치까지 자동으로 최신 상태로 변경되지는 않는다.
+
 3-1. pull
     - 개발 중인 `feature-member-entity` 브랜치에서 수행
     - `git pull origin develop`
@@ -80,7 +81,7 @@ https://docs.github.com/en/get-started/using-github/github-flow
         - merge 방법을 정해줘야 함. 
         - `git pull --rebase origin develop`
 
-3-2. fetch + merge
+3-2. fetch + merge   
     - 개발 중인 `feature-member-entity` 브랜치에서 수행
     - `git fetch origin develop`
         - 개인 리포지토리에 있는 최신 변경본이 local에 가져와진다.
