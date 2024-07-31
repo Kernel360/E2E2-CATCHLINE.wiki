@@ -79,6 +79,7 @@ https://docs.github.com/en/get-started/using-github/github-flow
     - merge vs rebase
         - merge 방법을 정해줘야 함. 
         - `git pull --rebase origin develop`
+
 3-2. fetch + merge
     - 개발 중인 `feature-member-entity` 브랜치에서 수행
     - `git fetch origin develop`
